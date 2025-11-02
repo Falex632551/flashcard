@@ -1,0 +1,5 @@
+{
+  "name": "Flashcards",
+  "description": "A minimalist, black and white flashcard application. All data is saved locally in your browser.",
+  "requestFramePermissions": []
+}
